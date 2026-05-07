@@ -1,6 +1,6 @@
 ##ATM Menu Program (Python)
 
-balance = 1000
+balance = 100000
 
 while True:
     print("\n----ATM MENU----")
